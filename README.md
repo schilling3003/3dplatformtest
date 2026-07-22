@@ -28,4 +28,12 @@ cargo build --release
 
 ## Visual Style
 
-The prototype uses colored 3D primitives (blue hero, red enemies, yellow projectiles, industrial platforms) to capture a retro *Mega Man* feel. Placeholder texture and audio assets can be added under `assets/` and wired into the renderer as the project grows.
+The game uses 2D pixel-art sprites drawn as 3D billboards inside a side-scrolling 3D world:
+
+- `assets/player.png` – blue Mega Man-style hero sprite (with a runtime-flipped left-facing variant).
+- `assets/enemy.png` – red Metool-style enemy sprite.
+- `assets/bullet.png` – yellow energy-shot sprite.
+- `assets/platform.png` – industrial metal platform texture.
+- `assets/background.png` – dark factory skyline backdrop.
+
+The `assets/` directory also contains a `README.md` with notes on replacing these generated placeholders with final art, models, music, and SFX.
